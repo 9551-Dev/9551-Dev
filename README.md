@@ -7,7 +7,7 @@
 ---
 
 
-I am a 18 year old amateur programmer, high voltage and power electronics hobbyist from czech republic (with an interest in photography)
+I am a 19 year old amateur programmer, high voltage and power electronics hobbyist from czech republic (with an interest in photography)
 
 
 Also kind of a shy a nerd :>
@@ -41,18 +41,3 @@ Also kind of a shy a nerd :>
   
 ![Stats](https://github-readme-stats.vercel.app/api/?username=9551-Dev&layout=compact&theme=tokyonight)
 ![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=9551-Dev&layout=compact&theme=tokyonight&langs_count=10)
-
-<div style="display: flex; justify-content: center; align: center">
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=74534592" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=74534592&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @9551-Dev" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=74534592&image_size=auto&color_scheme=light" width="550" height="auto">
-  </picture>
-</a>
-<a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?period=all_times&user_id=74534592" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?period=all_times&user_id=74534592&image_size=auto&color_scheme=dark" width="721" height="auto">
-    <img alt="Contribution Time Distribution of @9551-Dev" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?period=all_times&user_id=74534592&image_size=auto&color_scheme=light" width="550" height="auto">
-  </picture>
-</a>
-</div>
